@@ -1,29 +1,29 @@
 {
- "atualizado": "2026-11-17T19:43:44.170532+00:00",
+ "atualizado": "2026-11-23T20:20:48.786986+00:00",
  "canais": 8197,
  "paises": 174,
  "sem_pais": 849,
- "com_logo_original": 7021,
- "logo_gerado": 1176,
- "com_id_de_guia": 6906,
- "canais_com_guia": 1339,
+ "com_logo_original": 7023,
+ "logo_gerado": 1174,
+ "com_id_de_guia": 6883,
+ "canais_com_guia": 1334,
  "so_em_algumas_regioes": 940,
  "guia_por_fonte": {
   "all.xml": {
    "channels": 131,
-   "programmes": 3687
+   "programmes": 3660
   },
   "epg_ripper_UK1.xml.gz": {
    "channels": 59,
-   "programmes": 5514
+   "programmes": 5464
   },
   "epg_ripper_US2.xml.gz": {
-   "channels": 87,
-   "programmes": 14050
+   "channels": 86,
+   "programmes": 13794
   },
   "epg_ripper_US_LOCALS1.xml.gz": {
    "channels": 2,
-   "programmes": 171
+   "programmes": 169
   },
   "epg_ripper_US_SPORTS1.xml.gz": {
    "channels": 0,
@@ -31,19 +31,19 @@
   },
   "epg_ripper_CA2.xml.gz": {
    "channels": 26,
-   "programmes": 4208
+   "programmes": 4098
   },
   "epg_ripper_AU1.xml.gz": {
    "channels": 27,
-   "programmes": 5540
+   "programmes": 6105
   },
   "epg_ripper_NZ1.xml.gz": {
    "channels": 5,
-   "programmes": 916
+   "programmes": 828
   },
   "epg_ripper_ES1.xml.gz": {
    "channels": 36,
-   "programmes": 2443
+   "programmes": 3559
   },
   "epg_ripper_BR1.xml.gz": {
    "channels": 0,
@@ -51,27 +51,27 @@
   },
   "epg_ripper_BR2.xml.gz": {
    "channels": 36,
-   "programmes": 3747
+   "programmes": 3687
   },
   "epg_ripper_IT1.xml.gz": {
    "channels": 32,
-   "programmes": 3312
+   "programmes": 3450
   },
   "epg_ripper_FR1.xml.gz": {
    "channels": 69,
-   "programmes": 6752
+   "programmes": 7272
   },
   "epg_ripper_DE1.xml.gz": {
    "channels": 45,
-   "programmes": 5830
+   "programmes": 5802
   },
   "epg_ripper_MX1.xml.gz": {
    "channels": 2,
-   "programmes": 164
+   "programmes": 165
   },
   "epg_ripper_AR1.xml.gz": {
    "channels": 3,
-   "programmes": 267
+   "programmes": 407
   },
   "epg_ripper_CL1.xml.gz": {
    "channels": 0,
@@ -79,47 +79,47 @@
   },
   "epg_ripper_CO1.xml.gz": {
    "channels": 19,
-   "programmes": 1291
+   "programmes": 1267
   },
   "epg_ripper_PE1.xml.gz": {
    "channels": 10,
-   "programmes": 216
+   "programmes": 212
   },
   "epg_ripper_PT1.xml.gz": {
    "channels": 10,
-   "programmes": 534
+   "programmes": 564
   },
   "epg_ripper_TR1.xml.gz": {
    "channels": 18,
-   "programmes": 1538
+   "programmes": 1494
   },
   "epg_ripper_NL1.xml.gz": {
    "channels": 15,
-   "programmes": 3024
+   "programmes": 3013
   },
   "epg_ripper_PL1.xml.gz": {
    "channels": 61,
-   "programmes": 13895
+   "programmes": 14051
   },
   "epg_ripper_RO1.xml.gz": {
-   "channels": 73,
-   "programmes": 5685
+   "channels": 72,
+   "programmes": 6593
   },
   "epg_ripper_HU1.xml.gz": {
    "channels": 28,
-   "programmes": 2967
+   "programmes": 2903
   },
   "epg_ripper_CZ1.xml.gz": {
    "channels": 97,
-   "programmes": 5959
+   "programmes": 4921
   },
   "epg_ripper_GR1.xml.gz": {
    "channels": 23,
-   "programmes": 1986
+   "programmes": 1943
   },
   "epg_ripper_IN1.xml.gz": {
-   "channels": 286,
-   "programmes": 40598
+   "channels": 285,
+   "programmes": 40333
   },
   "epg_ripper_RU1.xml.gz": {
    "error": "HTTP Error 404: Not Found"

@@ -1010,27 +1010,27 @@ https://stream.swamiji.tv/YogaIPTV/smil:YogaStreamAU.smil/playlist.m3u8
 https://stream.swamiji.tv/YogaIPTV/smil:YogaStream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TV1Oberosterreich.at@SD" tvg-name="TV 1 Oberosterreich" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/8779a668697a.png" tvg-country="AT" tvg-language="German" group-title="Austria",TV 1 Oberosterreich (1080p)
 https://streaming10.huberwebmedia.at/LiveApp/streams/238985177034727564068269_adaptive.m3u8
-#EXTINF:-1 tvg-id="BakuTV.az@SD" tvg-name="Baku.TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/9a399502f769.png" tvg-country="AZ" tvg-language="Azerbaijani" tvg-category="News" group-title="Azerbaijan",Baku.TV (1080p)
+#EXTINF:-1 tvg-name="Baku.TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/9a399502f769.png" tvg-country="AZ" tvg-language="Azerbaijani" tvg-category="News" group-title="Azerbaijan",Baku.TV (1080p)
 https://rtmp.baku.tv/hls/bakutv.m3u8
 #EXTINF:-1 tvg-id="KanalS.az@SD" tvg-name="Kanal S" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/310fc41f40d7.png" tvg-country="AZ" tvg-language="Azerbaijani" tvg-category="General" group-title="Azerbaijan",Kanal S
 https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
-#EXTINF:-1 tvg-id="APATv.az@SD" tvg-name="APA Tv" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/ac2efcc73623.png" tvg-country="AZ" tvg-language="Azerbaijani" tvg-category="News" group-title="Azerbaijan",APA Tv (1080p)
+#EXTINF:-1 tvg-name="APA Tv" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/ac2efcc73623.png" tvg-country="AZ" tvg-language="Azerbaijani" tvg-category="News" group-title="Azerbaijan",APA Tv (1080p)
 http://stream.apa.tv/apastream/index.m3u8
 #EXTINF:-1 tvg-id="AyazTV.az@SD" tvg-name="Ayaz TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/b943a40deec4.png" tvg-country="AZ" tvg-language="Azerbaijani" tvg-category="General" group-title="Azerbaijan",Ayaz TV (1080p)
 https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8
 #EXTINF:-1 tvg-id="AzTV.az@SD" tvg-name="Az TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/066a6a7526a4.png" tvg-country="AZ" tvg-language="Azerbaijani" tvg-category="General" group-title="Azerbaijan",Az TV
 https://stream8.cinerama.uz/1455/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="AzadTV.az@SD" tvg-name="Azad TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/5afcd473c28c.png" tvg-country="AZ" tvg-language="Azerbaijani" tvg-category="General" group-title="Azerbaijan",Azad TV (1080p)
+#EXTINF:-1 tvg-id="AzadTV.az@HD" tvg-name="Azad TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/5afcd473c28c.png" tvg-country="AZ" tvg-language="Azerbaijani" tvg-category="General" group-title="Azerbaijan",Azad TV (1080p)
 #EXTVLCOPT:http-user-agent=No response
 #EXTVLCOPT:http-referrer=No response
 https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
-#EXTINF:-1 tvg-id="ELTV.az@SD" tvg-name="EL TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/a7717e7645a0.png" tvg-country="AZ" tvg-language="Azerbaijani" tvg-category="General" group-title="Azerbaijan",EL TV (360p)
+#EXTINF:-1 tvg-name="EL TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/a7717e7645a0.png" tvg-country="AZ" tvg-language="Azerbaijani" tvg-category="General" group-title="Azerbaijan",EL TV (360p)
 https://live.eltv.az/live/eltv/playlist.m3u8
-#EXTINF:-1 tvg-id="KapazTV.az@SD" tvg-name="Kapaz TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/c68af97bd032.png" tvg-country="AZ" tvg-language="Azerbaijani" tvg-category="News" group-title="Azerbaijan",Kapaz TV
+#EXTINF:-1 tvg-name="Kapaz TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/c68af97bd032.png" tvg-country="AZ" tvg-language="Azerbaijani" tvg-category="News" group-title="Azerbaijan",Kapaz TV
 http://85.132.78.122:8050/hls/stream/index.m3u8
-#EXTINF:-1 tvg-id="KNMusicTV.az@SD" tvg-name="KN Music TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/b00fa7709d67.png" tvg-country="AZ" tvg-language="Azerbaijani" tvg-category="Music" group-title="Azerbaijan",KN Music TV
+#EXTINF:-1 tvg-name="KN Music TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/b00fa7709d67.png" tvg-country="AZ" tvg-language="Azerbaijani" tvg-category="Music" group-title="Azerbaijan",KN Music TV
 https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="VilayetTV.az@SD" tvg-name="Vilayet TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/09f8cf9e0c0f.png" tvg-country="AZ" tvg-language="Azerbaijani;Arabic" tvg-category="General" group-title="Azerbaijan",Vilayet TV
+#EXTINF:-1 tvg-name="Vilayet TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/09f8cf9e0c0f.png" tvg-country="AZ" tvg-language="Azerbaijani;Arabic" tvg-category="General" group-title="Azerbaijan",Vilayet TV
 https://nl.livekadeh.com/hls2/vilayet.m3u8
 #EXTINF:-1 tvg-id="GuardianTalkRadio.bs@SD" tvg-name="Guardian Talk Radio" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/9b21e80ccfc8.png" tvg-country="BS" tvg-language="English" tvg-category="News" group-title="Bahamas",Guardian Talk Radio (1080p)
 https://cdn-edge1.streamcomedia.com/abr_tngr969fm/abr-tngr969fm_streams/playlist.m3u8
@@ -1559,7 +1559,7 @@ http://158.69.124.9:1935/5aabtv/5aabtv/playlist.m3u8
 https://uni01rtmp.tulix.tv/amazingdtv/amazingdtv/playlist.m3u8
 #EXTINF:-1 tvg-id="ApnaPunjabTV.ca@SD" tvg-name="Apna Punjab TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/48a3f79be824.png" tvg-country="CA" tvg-language="Hindi" tvg-category="Entertainment" group-title="Canada",Apna Punjab TV (720p)
 https://plus.gigabitcdn.net/live-stream/apna-punjab-H3sE/playlist.m3u8
-#EXTINF:-1 tvg-id="AzStarTV.ca@SD" tvg-name="Az Star TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/a88f6ad79184.png" tvg-country="CA" tvg-language="Azerbaijani" tvg-category="General" group-title="Canada",Az Star TV (1080p)
+#EXTINF:-1 tvg-name="Az Star TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/a88f6ad79184.png" tvg-country="CA" tvg-language="Azerbaijani" tvg-category="General" group-title="Canada",Az Star TV (1080p)
 https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8
 #EXTINF:-1 tvg-id="AzanTV.ca@SD" tvg-name="Azan TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/4fd9c4f9316a.png" tvg-country="CA" tvg-language="Bengali" tvg-category="Religious" group-title="Canada",Azan TV [testado só em: US]
 https://dbcanada.sonarbanglatv.com/azantv/atv/index.m3u8
@@ -3145,7 +3145,7 @@ https://ss2.tvrdomi.com:1936/eradiofonicas/eradiofonicas/playlist.m3u8
 http://190.122.104.210:5080/LiveApp/streams/tarima.m3u8
 #EXTINF:-1 tvg-id="TDNMedios.do@SD" tvg-name="TDN Medios" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/f353bed36fa3.png" tvg-country="DO" tvg-language="Spanish" group-title="Dominican Republic",TDN Medios (720p)
 https://castv10.plugstreaming.com:19360/tdntv/tdntv.m3u8
-#EXTINF:-1 tvg-id="TeleAntillas.do@SD" tvg-name="Tele Antillas" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/b74f37148a93.png" tvg-country="DO" tvg-language="Spanish" tvg-category="General" group-title="Dominican Republic",Tele Antillas (1080p)
+#EXTINF:-1 tvg-name="Tele Antillas" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/b74f37148a93.png" tvg-country="DO" tvg-language="Spanish" tvg-category="General" group-title="Dominican Republic",Tele Antillas (1080p)
 http://45.171.108.253:8888/TELEANTILLAS/index.m3u8
 #EXTINF:-1 tvg-id="TeleDajabonTV.do@HD" tvg-name="Tele Dajabon TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/2be81546441e.png" tvg-country="DO" tvg-language="Spanish" tvg-category="General" group-title="Dominican Republic",Tele Dajabon TV (720p) [testado só em: BR]
 https://5790d294af2dc.streamlock.net/dajabon/dajabon/playlist.m3u8
@@ -4875,7 +4875,7 @@ https://mumbai-edge.smartplaytv.in/10TV/index.m3u8
 https://thelegitpro.in/HDlive/22scope/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="24News.in@SD" tvg-name="24 News" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/ac4715d67367.png" tvg-country="IN" tvg-language="Malayalam" tvg-category="News" group-title="India",24 News (720p)
 https://mumt07.tangotv.in/zHjX9OFlTWENTYFOURNEWS/index.m3u8
-#EXTINF:-1 tvg-id="4SiDESTV.in@SD" tvg-name="4 SiDES TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/d09b945ace8d.png" tvg-country="IN" tvg-language="Telugu" tvg-category="News" group-title="India",4 SiDES TV (1080p)
+#EXTINF:-1 tvg-name="4 SiDES TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/d09b945ace8d.png" tvg-country="IN" tvg-language="Telugu" tvg-category="News" group-title="India",4 SiDES TV (1080p)
 https://stream.ottlive.co.in/4sidestv/index.m3u8
 #EXTINF:-1 tvg-id="4TVNews.in@SD" tvg-name="4TV News" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/ea5e5ad1a8ae.png" tvg-country="IN" tvg-language="Urdu" tvg-category="News" group-title="India",4TV News (576p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
@@ -5639,7 +5639,7 @@ https://samitaorigin.tangotv.in/ONTV/SAMITAORIGIN/index.m3u8
 https://mumt01.tangotv.in/O5aw8Zn3MOVIEPUNJAB/index.m3u8
 #EXTINF:-1 tvg-id="MoviesNow.in@HD" tvg-name="Movies Now" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/dbae391c4d38.png" tvg-country="IN" tvg-language="English;Tamil" tvg-category="Movies" group-title="India",Movies Now (360p)
 http://27.124.71.27/Movies_Now/index.m3u8
-#EXTINF:-1 tvg-id="MTV.in@SD" tvg-name="MTV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/f3331b1ed6eb.png" tvg-country="IN" tvg-language="Hindi" tvg-category="Entertainment" group-title="India",MTV (396p)
+#EXTINF:-1 tvg-id="MTV.in@International" tvg-name="MTV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/f3331b1ed6eb.png" tvg-country="IN" tvg-language="Hindi" tvg-category="Entertainment" group-title="India",MTV (396p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://bhoomtv.org/
 https://yupp-music.keralive.workers.dev/out/v1/a797c00cba954265ba781f92a57e2cf5/index.m3u8
@@ -6113,7 +6113,7 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starmaa1.smil/chunklist_b2628
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8
 #EXTINF:-1 tvg-id="StarPravah.in@HD" tvg-name="Star Pravah" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/eb550e9b75d9.png" tvg-country="IN" tvg-language="Marathi" tvg-category="Entertainment" group-title="India",Star Pravah (720p)
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starpravah.smil/chunklist_b1928000.m3u8
-#EXTINF:-1 tvg-id="StarSports2Telugu.in@HD" tvg-name="Star Sports 2 Telugu" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/73b0ba241309.png" tvg-country="IN" tvg-language="Telugu" tvg-category="Sports" group-title="India",Star Sports 2 Telugu (576p)
+#EXTINF:-1 tvg-name="Star Sports 2 Telugu" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/73b0ba241309.png" tvg-country="IN" tvg-language="Telugu" tvg-category="Sports" group-title="India",Star Sports 2 Telugu (576p)
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 https://real-vk.proxy.nellaiiptv.com/SDMEDIA/index.m3u8
 #EXTINF:-1 tvg-id="StarUtsav.in@SD" tvg-name="Star Utsav" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/971d448caf3e.png" tvg-country="IN" tvg-language="Hindi" tvg-category="Entertainment" group-title="India",Star Utsav (576p)
@@ -9031,7 +9031,7 @@ https://205444.global.ssl.fastly.net/64ee8a084b935f9f8a6f8825/live_ab333a6093bc1
 https://rds3.desdeparaguay.net/4dmasnoticiastv/4dmasnoticiastv/playlist.m3u8
 #EXTINF:-1 tvg-id="5DiasTV.py@SD" tvg-name="5Dias TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/fa8ab9877a4a.png" tvg-country="PY" tvg-language="Spanish" tvg-category="Business" group-title="Paraguay",5Dias TV
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/13.m3u8
-#EXTINF:-1 tvg-id="A24Paraguay.py@SD" tvg-name="A24 Paraguay" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/90219f42e942.png" tvg-country="PY" tvg-language="Spanish" tvg-category="News" group-title="Paraguay",A24 Paraguay
+#EXTINF:-1 tvg-name="A24 Paraguay" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/90219f42e942.png" tvg-country="PY" tvg-language="Spanish" tvg-category="News" group-title="Paraguay",A24 Paraguay
 https://tv.mitvparaguay.com/hls?type=hls&id=a24
 #EXTINF:-1 tvg-id="ABCTVParaguay.py@SD" tvg-name="ABC-TV Paraguay" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/a584dec61503.png" tvg-country="PY" tvg-language="Spanish" tvg-category="News" group-title="Paraguay",ABC-TV Paraguay
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/7.m3u8
@@ -9041,7 +9041,7 @@ https://tigocloud.desdeparaguay.net/agrtv/agrtv/playlist.m3u8
 https://video.wilohosting.com:19360/alcancefmtv/alcancefmtv.m3u8
 #EXTINF:-1 tvg-id="AltMediaTV.py@SD" tvg-name="Alt Media TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/218118673856.png" tvg-country="PY" tvg-language="Spanish" tvg-category="Entertainment" group-title="Paraguay",Alt Media TV [testado só em: US]
 https://video.hostingcaaguazu.com:19360/altmedia/altmedia.m3u8
-#EXTINF:-1 tvg-id="AmericaParaguay.py@SD" tvg-name="America Paraguay" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/1cb2244eebe8.png" tvg-country="PY" tvg-language="Spanish" tvg-category="General" group-title="Paraguay",America Paraguay
+#EXTINF:-1 tvg-name="America Paraguay" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/1cb2244eebe8.png" tvg-country="PY" tvg-language="Spanish" tvg-category="General" group-title="Paraguay",America Paraguay
 https://tv.mitvparaguay.com/hls?type=hls&id=americatv
 #EXTINF:-1 tvg-id="BrunoMasiTV.py@SD" tvg-name="Bruno Masi TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/1b11d8efad62.png" tvg-country="PY" tvg-language="Spanish" tvg-category="General" group-title="Paraguay",Bruno Masi TV (1080p)
 https://rds3.desdeparaguay.net/brunomasitv/brunomasitv/playlist.m3u8
@@ -9148,7 +9148,7 @@ http://45.170.130.224:8000/play/a036/index.m3u8?hls
 #EXTINF:-1 tvg-id="Telefuturo.py@SD" tvg-name="Telefuturo" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/339d0ad9d2ca.png" tvg-country="PY" tvg-language="Spanish" tvg-category="General" group-title="Paraguay",Telefuturo (1080p)
 #EXTVLCOPT:http-referrer=https://www.telefuturo.com.py
 https://copacotf.desdeparaguay.net/telefuturo/telefuturo_py_alta/playlist.m3u8
-#EXTINF:-1 tvg-id="Trece.py@SD" tvg-name="Trece" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/b383aa1d68ad.png" tvg-country="PY" tvg-language="Spanish" tvg-category="General" group-title="Paraguay",Trece
+#EXTINF:-1 tvg-name="Trece" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/b383aa1d68ad.png" tvg-country="PY" tvg-language="Spanish" tvg-category="General" group-title="Paraguay",Trece
 https://tv.mitvparaguay.com/hls?type=hls&id=trece
 #EXTINF:-1 tvg-id="Tropicalia939FM.py@SD" tvg-name="Tropicalia 93.9 FM" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/ee178a147e9f.png" tvg-country="PY" tvg-language="Spanish" tvg-category="Music" group-title="Paraguay",Tropicalia 93.9 FM
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/67.m3u8
@@ -9187,7 +9187,7 @@ https://live-evg8.tv360.bitel.com.pe/bitel/agroSRT/playlist.m3u8
 https://play.agenciastreaming.com:8081/tvalturalimalive/video.m3u8
 #EXTINF:-1 tvg-id="AmazonicaTV.pe@SD" tvg-name="Amazonica TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/eab36aa89dd6.png" tvg-country="PE" tvg-language="Spanish" tvg-category="General" group-title="Peru",Amazonica TV (480p)
 https://live-evg8.tv360.bitel.com.pe/bitel/amazonicatvSRT/playlist.m3u8
-#EXTINF:-1 tvg-id="AmericaInternacional.pe@SD" tvg-name="America Internacional" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/0da563e88117.png" tvg-country="PE" tvg-language="Spanish" tvg-category="General" group-title="Peru",America Internacional (720p)
+#EXTINF:-1 tvg-name="America Internacional" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/0da563e88117.png" tvg-country="PE" tvg-language="Spanish" tvg-category="General" group-title="Peru",America Internacional (720p)
 https://api-ott.americatv.com.pe/loggingmediaurlpassthrough/a.m3u8?version=12&id=10&partner=whaletv&tag_id=139913&app_name=Whale+TV%2B&app_store=Browser&ic=IAB1&url=&wtv_channel_id=0470&content_id=&content_genre=News&content_title=&content_series=&content_season=&content_episode=&language=&dur=&rating=12%2B&content_producer_name=OTTera_AmericaTV_AmericaTelevision&content_categories=IAB19-29%2CIAB12&content_custom_1_param=OTTera&content_custom_2_param=F%2CM&content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59&tv_language=&device_make=&tv_vendor=&brand_name=&device_model=&tv_model=&gdpr=1&gdpr_consent=&did=&ua=&ip=&dnt=&lmt=&coppa=0&us_privacy=1YNN&min_dur=5&max_dur=30&cb=&h=&w=&content_livestream=1&placement=1&ap=1&mute=0&skip=0&ads.gdpr=0
 #EXTINF:-1 tvg-id="AmericaTelevision.pe@SD" tvg-name="America Television" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/93c042e18bc2.png" tvg-country="PE" tvg-language="Spanish" tvg-category="General" group-title="Peru",America Television (1080p)
 http://190.93.224.42/AMERICA-TV/index.m3u8
@@ -9822,13 +9822,13 @@ https://627bb251f23c7.streamlock.net:444/CDMInternacional/CDMInternacional/playl
 https://amg01529-defiancetv-defiancemedia-glewed-tre8x.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="EBNTelevision.pr@WIDP" tvg-name="EBN Television" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/e07c4ffdc211.png" tvg-country="PR" tvg-language="Spanish" tvg-category="Religious" group-title="Puerto Rico",EBN Television (720p)
 https://627bb251f23c7.streamlock.net:444/EBNTELEVISION/EBNTELEVISION/playlist.m3u8
-#EXTINF:-1 tvg-id="FamiliaVisionHD.pr@SD" tvg-name="Familia Vision HD" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/e6b34fe8f601.png" tvg-country="PR" tvg-language="Spanish" tvg-category="Religious" group-title="Puerto Rico",Familia Vision HD (1080p) [testado só em: US]
+#EXTINF:-1 tvg-name="Familia Vision HD" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/e6b34fe8f601.png" tvg-country="PR" tvg-language="Spanish" tvg-category="Religious" group-title="Puerto Rico",Familia Vision HD (1080p) [testado só em: US]
 https://584097344c1f0.streamlock.net/29/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="FarodeSantidadTV.pr@SD" tvg-name="Faro de Santidad TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/5df87b32fd96.png" tvg-country="PR" tvg-language="Spanish" tvg-category="Religious" group-title="Puerto Rico",Faro de Santidad TV (720p)
 https://5dbcd1053301e.streamlock.net:4443/farodesantidad/farodesantidad/playlist.m3u8
 #EXTINF:-1 tvg-id="LaX.pr@SD" tvg-name="La-X" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/bdb018b5ed27.png" tvg-country="PR" tvg-language="Spanish" tvg-category="Music" group-title="Puerto Rico",La-X (720p)
 https://stream.eleden.com/livelax/ngrp:livelax_all/playlist.m3u8
-#EXTINF:-1 tvg-id="NuevaVidaFM.pr@SD" tvg-name="Nueva Vida FM" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/47a2951b4383.png" tvg-country="PR" tvg-language="Spanish" tvg-category="Religious" group-title="Puerto Rico",Nueva Vida FM (720p)
+#EXTINF:-1 tvg-id="WCLO501.pr@SD" tvg-name="Nueva Vida FM" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/47a2951b4383.png" tvg-country="PR" tvg-language="Spanish" tvg-category="Religious" group-title="Puerto Rico",Nueva Vida FM (720p)
 https://stream.nuevavidafm.net:3937/live/nuevavidalive.m3u8
 #EXTINF:-1 tvg-id="ParaisoTV.pr@SD" tvg-name="Paraiso TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/6ae89e48bf19.png" tvg-country="PR" tvg-language="Spanish" tvg-category="Religious" group-title="Puerto Rico",Paraiso TV (720p)
 https://stream.eleden.com/livewtpm/ngrp:livewtpm_all/playlist.m3u8
@@ -9993,7 +9993,7 @@ https://live77cdn2.antenaplay.ro/live2_fast/ch4/stream.m3u8
 https://edge-ar.rcs-rds.ro/digi24ar/index.m3u8
 #EXTINF:-1 tvg-id="Digi4K.ro@UHD" tvg-name="Digi 4K" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/1e12ca469f5e.png" tvg-country="RO" tvg-language="Romanian" group-title="Romania",Digi 4K (2160p)
 https://vip-acasatv.online:25463/lrZuGxAuP3/6782859900/5928.m3u8
-#EXTINF:-1 tvg-id="DiscoveryChannel.ro@SD" tvg-name="Discovery Channel" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/bd4db66a21d2.png" tvg-country="RO" tvg-language="Romanian" tvg-category="Entertainment" group-title="Romania",Discovery Channel
+#EXTINF:-1 tvg-name="Discovery Channel" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/bd4db66a21d2.png" tvg-country="RO" tvg-language="Romanian" tvg-category="Entertainment" group-title="Romania",Discovery Channel
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://92.180.26.103:80/stream/28/index.m3u8
 #EXTINF:-1 tvg-id="DottoTV.ro@SD" tvg-name="Dotto TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/19bc5b65bd21.png" tvg-country="RO" tvg-language="Romanian" tvg-category="News" group-title="Romania",Dotto TV (1080p)
@@ -10132,7 +10132,7 @@ https://live.sangeorztv.ro:8443/live/index.m3u8?cookieCheck=1
 https://live.senstv.ro/live/senstv_1080p/chunklist.m3u8
 #EXTINF:-1 tvg-id="SmartRadio.ro@SD" tvg-name="Smart Radio" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/e739aaa47048.png" tvg-country="RO" tvg-language="Romanian;English" tvg-category="Music" group-title="Romania",Smart Radio (576p) [testado só em: BR]
 https://streamw.m.ro/Regie/radio.stream/chunklist.m3u8
-#EXTINF:-1 tvg-id="SportExtra.ro@HD" tvg-name="Sport Extra" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/4751bb51c0ee.png" tvg-country="RO" tvg-language="Romanian" tvg-category="Sports" group-title="Romania",Sport Extra
+#EXTINF:-1 tvg-name="Sport Extra" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/4751bb51c0ee.png" tvg-country="RO" tvg-language="Romanian" tvg-category="Sports" group-title="Romania",Sport Extra
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://92.180.26.103:80/stream/93/index.m3u8
 #EXTINF:-1 tvg-id="SportTotalFM.ro@SD" tvg-name="Sport Total FM" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/e8308740f870.png" tvg-country="RO" tvg-language="Romanian" tvg-category="Sports" group-title="Romania",Sport Total FM (720p)
@@ -11191,13 +11191,13 @@ https://stream.sen-gt.com/Mbacke/myStream/playlist.m3u8
 https://vdo2.pro-fhi.net:3297/stream/play.m3u8
 #EXTINF:-1 tvg-id="SenJeunesTV.sn@SD" tvg-name="SenJeunes TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/1419d954daac.png" tvg-country="SN" tvg-language="French" tvg-category="General" group-title="Senegal",SenJeunes TV (720p)
 https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8
-#EXTINF:-1 tvg-name="Kurir TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/b4e998c7e163.png" tvg-country="RS" group-title="Serbia",Kurir TV
+#EXTINF:-1 tvg-id="KurirTV.rs@SD" tvg-name="Kurir TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/b4e998c7e163.png" tvg-country="RS" group-title="Serbia",Kurir TV
 https://static.am.mediaoutcast.com/storage/nQJnjJkO/nQJnjJkO/stream/O68x4o8g/720p/720p.m3u8
 #EXTINF:-1 tvg-id="RTS2.rs@SD" tvg-name="RTS 2" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/0026aea2223c.png" tvg-country="RS" tvg-language="Serbian" group-title="Serbia",RTS 2 (720p)
 https://webtvstream.bhtelecom.ba/rts2.m3u8
-#EXTINF:-1 tvg-name="RTS Svet" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/c2fa956d7ffa.png" tvg-country="RS" group-title="Serbia",RTS Svet (720p)
+#EXTINF:-1 tvg-id="RTSSvet.rs@SD" tvg-name="RTS Svet" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/c2fa956d7ffa.png" tvg-country="RS" group-title="Serbia",RTS Svet (720p)
 https://webtvstream.bhtelecom.ba/rts_svet.m3u8
-#EXTINF:-1 tvg-id="DMSat.rs@SD" tvg-name="DM Sat" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/8360851b28dc.png" tvg-country="RS" tvg-language="Serbian" tvg-category="Music" group-title="Serbia",DM Sat (576p) [testado só em: US]
+#EXTINF:-1 tvg-name="DM Sat" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/8360851b28dc.png" tvg-country="RS" tvg-language="Serbian" tvg-category="Music" group-title="Serbia",DM Sat (576p) [testado só em: US]
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 https://shift03.isp.bg/DMSat/index.m3u8
 #EXTINF:-1 tvg-id="IDJTV.rs@SD" tvg-name="IDJTV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/7676920d3d62.png" tvg-country="RS" tvg-language="Serbian" group-title="Serbia",IDJTV (1080p)
@@ -11761,7 +11761,7 @@ https://secure3.todostreaming.es/live/imastv-livestream.m3u8
 https://interalmeria.tv/directo/live.m3u8
 #EXTINF:-1 tvg-id="IntercomarcalTV.es@SD" tvg-name="Intercomarcal TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/02be2ce7e0a6.png" tvg-country="ES" tvg-language="Spanish" tvg-category="General" group-title="Spain",Intercomarcal TV (576p)
 https://streamingtvi.gestec-video.com/hls/tvixa.m3u8
-#EXTINF:-1 tvg-id="Kidz.es@SD" tvg-name="Kidz" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/ed5e00fd6821.png" tvg-country="ES" tvg-language="Spanish" tvg-category="Entertainment" group-title="Spain",Kidz (1080p) [testado só em: BR]
+#EXTINF:-1 tvg-name="Kidz" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/ed5e00fd6821.png" tvg-country="ES" tvg-language="Spanish" tvg-category="Entertainment" group-title="Spain",Kidz (1080p) [testado só em: BR]
 https://c82fe9a663ed758d6c517fb44c28ba73.4gfbw5.channel-assembly.mediatailor.eu-west-1.amazonaws.com/v1/channel/648c271d2bfab0e4177a0d61/648c271d2bfab0e4177a0d61/3.m3u8
 #EXTINF:-1 tvg-id="KinoKazka.es@SD" tvg-name="KinoKazka" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/645ef64e3a32.png" tvg-country="ES" tvg-language="Ukrainian" tvg-category="Kids" group-title="Spain",KinoKazka (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
@@ -12183,7 +12183,7 @@ https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR
 https://tv.elyssatv.com/live/master.m3u8
 #EXTINF:-1 tvg-id="MosaiqueFM.tn@SD" tvg-name="Mosaique FM" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/df1e959f1d48.png" tvg-country="TN" tvg-language="Arabic" tvg-category="Music" group-title="Tunisia",Mosaique FM (1080p)
 https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR
-#EXTINF:-1 tvg-id="TRT1.tr@SD" tvg-name="TRT 1" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/07e3ec52360f.png" tvg-country="TR" tvg-language="Turkish" group-title="Turkiye",TRT 1 (1440p)
+#EXTINF:-1 tvg-id="TRT1.tr@HD" tvg-name="TRT 1" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/07e3ec52360f.png" tvg-country="TR" tvg-language="Turkish" group-title="Turkiye",TRT 1 (1440p)
 https://tv-trt1.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRT2.tr@SD" tvg-name="TRT 2" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/99b043b57852.png" tvg-country="TR" tvg-language="Turkish" group-title="Turkiye",TRT 2 (1440p) [testado só em: US]
 https://tv-trt2.medya.trt.com.tr/master.m3u8
@@ -14032,7 +14032,7 @@ http://38.87.224.19:2220/play/a03u/index.m3u8
 https://castus-vod-dev.s3.amazonaws.com/vod_clients/kvcr/live/ch1/video.m3u8
 #EXTINF:-1 tvg-id="FoodNetwork.us@East" tvg-name="Food Network" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/627759ea34b8.png" tvg-country="US" tvg-language="English" tvg-category="Cooking" group-title="United States",Food Network (1080p)
 http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
-#EXTINF:-1 tvg-id="Fox.us@KDFW" tvg-name="Fox" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/1d67578e95e2.png" tvg-country="US" tvg-language="English" tvg-category="General" group-title="United States",Fox (1080p)
+#EXTINF:-1 tvg-name="Fox" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/1d67578e95e2.png" tvg-country="US" tvg-language="English" tvg-category="General" group-title="United States",Fox (1080p)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-fox4dallaskdfw-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="FoxBusinessNetwork.us@SD" tvg-name="Fox Business Network" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/3c794f584ed2.png" tvg-country="US" tvg-language="English" tvg-category="Business" group-title="United States",Fox Business Network (432p)
 https://tvsen6.aynaott.com/foxbusiness/index.m3u8
@@ -14127,7 +14127,7 @@ https://rpn.bozztv.com/dvrfl04/itv04019/index.m3u8
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-gritxtra-tablo/playlist.m3u8
 #EXTINF:-1 tvg-id="GuangdongTVAmerica.us@SD" tvg-name="Guangdong TV America" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/971e3c745706.png" tvg-country="US" tvg-language="Chinese" tvg-category="General" group-title="United States",Guangdong TV America
 https://h5cul1yar48um3t.wcetv.com/hls/gdtv.m3u8
-#EXTINF:-1 tvg-id="GunAzTV.us@SD" tvg-name="GunAz TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/ef45f53dd8ff.png" tvg-country="US" tvg-language="Azerbaijani" tvg-category="General" group-title="United States",GunAz TV
+#EXTINF:-1 tvg-name="GunAz TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/ef45f53dd8ff.png" tvg-country="US" tvg-language="Azerbaijani" tvg-category="General" group-title="United States",GunAz TV
 https://tv.gunaz.tv/hls/live.m3u8
 #EXTINF:-1 tvg-id="HallmarkMoviesMore.us@SD" tvg-name="Hallmark Movies & More" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/4ac9410fedfc.png" tvg-country="US" tvg-language="English" tvg-category="Movies" group-title="United States",Hallmark Movies & More (1080p) [testado só em: US]
 https://pb-clwlfvkqpn19r.akamaized.net/Hallmark_Movies_&_More.m3u8
@@ -14478,13 +14478,13 @@ https://mtchls.wns.live/hls/stream.m3u8
 http://23.237.104.106:8080/USA_MTV/index.m3u8
 #EXTINF:-1 tvg-id="MTVLatinAmerica.us@Panregional" tvg-name="MTV Latin America" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/cc72a038c053.png" tvg-country="US" tvg-language="Spanish" tvg-category="Entertainment" group-title="United States",MTV Latin America (1080p) [testado só em: US]
 http://15.204.246.24:8080/MTVHD/index.m3u8
-#EXTINF:-1 tvg-id="MTVLive.us@SD" tvg-name="MTV Live" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/e1d52ab31c5f.png" tvg-country="US" tvg-language="English" tvg-category="Music" group-title="United States",MTV Live (1080p)
+#EXTINF:-1 tvg-name="MTV Live" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/e1d52ab31c5f.png" tvg-country="US" tvg-language="English" tvg-category="Music" group-title="United States",MTV Live (1080p)
 http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
 #EXTINF:-1 tvg-id="MuslimNetworkTV.us@SD" tvg-name="Muslim Network TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/0839065013e3.png" tvg-country="US" tvg-language="English;Arabic" tvg-category="Religious" group-title="United States",Muslim Network TV
 https://afghantv.app/hls2/muslimnetwork/index.m3u8
 #EXTINF:-1 tvg-id="MyDestinationTV.us@SD" tvg-name="MyDestination.TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/90ef8a4e29cd.png" tvg-country="US" tvg-language="English" tvg-category="Travel" group-title="United States",MyDestination.TV (720p)
 https://a-cdn.klowdtv.com/live2/mydestinationtv_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="MysteryScienceTheater3000.us@SD" tvg-name="Mystery Science Theater 3000" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/e44e1a18a9f7.png" tvg-country="US" tvg-language="English" tvg-category="Comedy" group-title="United States",Mystery Science Theater 3000 (1080p)
+#EXTINF:-1 tvg-name="Mystery Science Theater 3000" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/e44e1a18a9f7.png" tvg-country="US" tvg-language="English" tvg-category="Comedy" group-title="United States",Mystery Science Theater 3000 (1080p)
 https://mst3k-vizio.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="MysteryTV.us@UK" tvg-name="Mystery TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/4fc5c87529bc.png" tvg-country="US" tvg-language="English" tvg-category="Entertainment" group-title="United States",Mystery TV (1080p)
 https://aenetworks-mysterytv-rakuten.amagi.tv/playlist.m3u8
@@ -15029,7 +15029,7 @@ http://45.134.141.161:2200/ARG/TNT/index.m3u8
 http://190.61.47.54:8000/play/a02f/index.m3u8
 #EXTINF:-1 tvg-id="TODAYAllDay.us@SD" tvg-name="TODAY All Day" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/98a1b93b75fb.png" tvg-country="US" tvg-language="English" tvg-category="News" group-title="United States",TODAY All Day (1080p)
 https://d37kx062o4ii0p.cloudfront.net/master.m3u8
-#EXTINF:-1 tvg-id="TomSingsTV.us@HD" tvg-name="Tom Sings TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/318dfbe7964a.png" tvg-country="US" tvg-language="English" tvg-category="Kids" group-title="United States",Tom Sings TV (1080p) [testado só em: BR]
+#EXTINF:-1 tvg-name="Tom Sings TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/318dfbe7964a.png" tvg-country="US" tvg-language="English" tvg-category="Kids" group-title="United States",Tom Sings TV (1080p) [testado só em: BR]
 #EXTVLCOPT:http-referrer=https://tomsings.bamboo-cloud.com/channel/6af043956f49ecefd30d7fd4
 https://vodcdn.bamboo-cloud.com/livehls/6af043956f49ecefd30d7fd4/master.m3u8
 #EXTINF:-1 tvg-id="ToonamiAftermath.us@East" tvg-name="Toonami Aftermath" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/928a11244e4b.png" tvg-country="US" tvg-language="English" tvg-category="Animation" group-title="United States",Toonami Aftermath (480p)
@@ -15385,7 +15385,7 @@ https://streamtv.latinamedios.com:3413/live/latinatvlive.m3u8
 https://59d39900ebfb8.streamlock.net/valetv_480/valetv_480/playlist.m3u8
 #EXTINF:-1 tvg-id="123TV.ve@SD" tvg-name="123TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/08048d92f1a9.png" tvg-country="VE" tvg-language="Spanish" tvg-category="Kids" group-title="Venezuela",123TV (480p)
 http://200.59.191.177:8000/play/a0lb/index.m3u8
-#EXTINF:-1 tvg-id="AbejalesTV.ve@HD" tvg-name="AbejalesTV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/9b44a8b8ec79.png" tvg-country="VE" tvg-language="Spanish" tvg-category="Entertainment" group-title="Venezuela",AbejalesTV (720p) [testado só em: BR]
+#EXTINF:-1 tvg-name="AbejalesTV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/9b44a8b8ec79.png" tvg-country="VE" tvg-language="Spanish" tvg-category="Entertainment" group-title="Venezuela",AbejalesTV (720p) [testado só em: BR]
 https://streaming5.globalhostla.com/rtplive/abejales/playlist.m3u8
 #EXTINF:-1 tvg-id="AguacateTV.ve@SD" tvg-name="Aguacate TV" tvg-logo="https://raw.githubusercontent.com/adailtononline-cmd/iptv/main/logos/22b6144575de.png" tvg-country="VE" tvg-language="Spanish" tvg-category="Entertainment" group-title="Venezuela",Aguacate TV (1080p)
 https://stream.aguacatetv.com:3949/hybrid/play.m3u8
